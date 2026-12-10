@@ -1,2 +1,2 @@
 [checks]
-test = "python3 -m pytest -q"
+test = "uvx pytest -q"
